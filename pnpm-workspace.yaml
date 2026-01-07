@@ -1,0 +1,5 @@
+packages:
+ - 'client'
+ - 'server'
+ - 'shared'
+# 配置pnpm工作区，定义项目包含哪些包。

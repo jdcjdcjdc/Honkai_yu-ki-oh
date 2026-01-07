@@ -1,0 +1,22 @@
+{
+    "name":"honkai-yu-ki-oh",
+    "version":"0.0.0",
+    "description": "",
+    "keywords": ["ygo","yu-ki-oh","hongkai:starrail"],
+    "private": true,
+    "scripts": {
+        "dev":"concurrently \"pnpm --filter client dev\" \"pnpm --filter server dev\"",
+        "build":"pnpm -r build",
+        "lint":"pnpm -r lint",
+        "type-check":"pnpm -r type-check"
+    },
+    "devDependencies": {
+        "@types/node":"^20.0.0",
+        "concurrently":"^8.2.0",
+        "typescript":"^5.0.0"
+    },
+    "engines": {
+        "node":">=18.0.0",
+        "pnpm":">=8.0.0"
+    }
+}
